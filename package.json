@@ -1,0 +1,22 @@
+{
+  "name": "nominatim-proxy",
+  "version": "1.0.0",
+  "description": "Vercel proxy for Nominatim geocoding API",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "keywords": [
+    "nominatim",
+    "geocoding",
+    "proxy",
+    "vercel"
+  ],
+  "author": "Jurni Travel App",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "vercel": "^32.0.0"
+  }
+} 
